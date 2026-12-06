@@ -9,7 +9,7 @@ tags:   study godot C++
 
 # [Godot 齿轮系统 C++ 扩展](https://github.com/fantasywoc/godot_GearWheel_extension)
 
-## 项目介绍
+## 项目介绍[video](https://www.bilibili.com/video/BV1KQhszCERk/?spm_id_from=333.1387.collection.video_card.click&vd_source=bb719796a8b46e940adc1c3c53e77459)
 
 这是一个基于 Godot Engine 的 C++ 扩展，提供完整的 2D 齿轮物理系统，支持机械结构模拟与游戏应用。该扩展使用 GDExtension 技术，为 Godot 引擎添加了专业的齿轮相关功能。
 
