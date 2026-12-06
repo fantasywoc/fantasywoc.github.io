@@ -30,7 +30,7 @@ tags:   study  godot C++
 </div>
 
 
-##  项目概述
+##  项目概述[video](https://www.bilibili.com/video/BV1yTbQz6EGx/?spm_id_from=333.1387.collection.video_card.click&vd_source=bb719796a8b46e940adc1c3c53e77459)
 
 这是一个基于 Godot 4 和 C++ 的绳索项目，使用 C++ GDExtension  和 gdscript
 
